@@ -61,27 +61,24 @@ class PLACEHOLDER_02 {
                 .chars()
                 .filter(Character::isLetterOrDigit)
                 .map(Character::toLowerCase)
-                .forEach(
-                        PLACEHOLDER_31 -> {
-                            int PLACEHOLDER_32 = PLACEHOLDER_31 - PLACEHOLDER_10;
-                            if (PLACEHOLDER_32 < 0) {
-                                PLACEHOLDER_30.appendCodePoint(PLACEHOLDER_31);
-                            } else if (PLACEHOLDER_28 == PLACEHOLDER_01.PLACEHOLDER_11) {
-                                PLACEHOLDER_30.appendCodePoint(
-                                        PLACEHOLDER_10
-                                                + Math.floorMod(
-                                                        (PLACEHOLDER_26 * PLACEHOLDER_32)
-                                                                + PLACEHOLDER_27,
-                                                        PLACEHOLDER_09));
-                            } else if (PLACEHOLDER_28 == PLACEHOLDER_01.PLACEHOLDER_12) {
-                                PLACEHOLDER_30.appendCodePoint(
-                                        PLACEHOLDER_10
-                                                + Math.floorMod(
-                                                        PLACEHOLDER_29
-                                                                * (PLACEHOLDER_32 - PLACEHOLDER_27),
-                                                        PLACEHOLDER_09));
-                            }
-                        });
+                .forEach(PLACEHOLDER_31 -> {
+                    int PLACEHOLDER_32 = PLACEHOLDER_31 - PLACEHOLDER_10;
+                    if (PLACEHOLDER_32 < 0) {
+                        PLACEHOLDER_30.appendCodePoint(PLACEHOLDER_31);
+                    } else if (PLACEHOLDER_28 == PLACEHOLDER_01.PLACEHOLDER_11) {
+                        PLACEHOLDER_30.appendCodePoint(
+                                PLACEHOLDER_10
+                                        + Math.floorMod(
+                                                (PLACEHOLDER_26 * PLACEHOLDER_32) + PLACEHOLDER_27,
+                                                PLACEHOLDER_09));
+                    } else if (PLACEHOLDER_28 == PLACEHOLDER_01.PLACEHOLDER_12) {
+                        PLACEHOLDER_30.appendCodePoint(
+                                PLACEHOLDER_10
+                                        + Math.floorMod(
+                                                PLACEHOLDER_29 * (PLACEHOLDER_32 - PLACEHOLDER_27),
+                                                PLACEHOLDER_09));
+                    }
+                });
         return PLACEHOLDER_30.toString();
     }
 }
